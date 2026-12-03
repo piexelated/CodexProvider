@@ -187,6 +187,16 @@
       "status": "passed",
       "test_suite_revision": "df6efb246126c9277309648daecf3eaad386422d",
       "tested_at": "2026-11-25"
+    },
+    {
+      "ai": "262.10315.187",
+      "cli": "0.173.0",
+      "idea": "2026.2.2",
+      "marketplace_compatible": true,
+      "reason": "Full Docker compatibility check passed",
+      "status": "passed",
+      "test_suite_revision": "07e0fe34e1c6b0ff7783e0490a152a2dc7715c44",
+      "tested_at": "2026-12-03"
     }
   ],
   "discover_cli_after": "2026-09-25",
