@@ -197,6 +197,16 @@
       "status": "passed",
       "test_suite_revision": "07e0fe34e1c6b0ff7783e0490a152a2dc7715c44",
       "tested_at": "2026-12-03"
+    },
+    {
+      "ai": "262.10315.187",
+      "cli": "0.174.0",
+      "idea": "2026.2.2",
+      "marketplace_compatible": true,
+      "reason": "Full Docker compatibility check passed",
+      "status": "passed",
+      "test_suite_revision": "af43459e4b1107b87cfc748f8cc5322fc622fb41",
+      "tested_at": "2026-12-04"
     }
   ],
   "discover_cli_after": "2026-09-25",
@@ -434,6 +444,15 @@
       "tested_at": "2026-11-25"
     },
     {
+      "ai": "262.13037.15",
+      "idea": "2026.2.6",
+      "marketplace_compatible": true,
+      "reason": "Gradle task compileKotlin failed against the selected binaries",
+      "status": "failed",
+      "test_suite_revision": "af43459e4b1107b87cfc748f8cc5322fc622fb41",
+      "tested_at": "2026-12-04"
+    },
+    {
       "ai": "263.7307.200",
       "idea": "2026.3",
       "marketplace_compatible": true,
@@ -459,6 +478,15 @@
       "status": "failed",
       "test_suite_revision": "df6efb246126c9277309648daecf3eaad386422d",
       "tested_at": "2026-11-25"
+    },
+    {
+      "ai": "263.8311.190",
+      "idea": "2026.3.1",
+      "marketplace_compatible": true,
+      "reason": "Gradle task compileKotlin failed against the selected binaries",
+      "status": "failed",
+      "test_suite_revision": "af43459e4b1107b87cfc748f8cc5322fc622fb41",
+      "tested_at": "2026-12-04"
     }
   ],
   "schema": 2
