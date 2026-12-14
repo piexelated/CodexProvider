@@ -217,6 +217,26 @@
       "status": "passed",
       "test_suite_revision": "5801f228d754c91bf53ab5f0906791d6c4c7f20d",
       "tested_at": "2026-12-09"
+    },
+    {
+      "ai": "262.10315.187",
+      "cli": "0.177.3",
+      "idea": "2026.2.2",
+      "marketplace_compatible": true,
+      "reason": "Full Docker compatibility check passed",
+      "status": "passed",
+      "test_suite_revision": "b40c454927c0a9bc0a9d7763712ec0d18998a21a",
+      "tested_at": "2026-12-14"
+    },
+    {
+      "ai": "262.10315.187",
+      "cli": "0.177.4",
+      "idea": "2026.2.2",
+      "marketplace_compatible": true,
+      "reason": "Gradle task codexCliTest failed against the selected binaries",
+      "status": "failed",
+      "test_suite_revision": "b40c454927c0a9bc0a9d7763712ec0d18998a21a",
+      "tested_at": "2026-12-14"
     }
   ],
   "discover_cli_after": "2026-09-25",
