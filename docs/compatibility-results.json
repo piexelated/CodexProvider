@@ -220,6 +220,16 @@
     },
     {
       "ai": "262.10315.187",
+      "cli": "0.177.1",
+      "idea": "2026.2.2",
+      "marketplace_compatible": true,
+      "reason": "Full Docker compatibility check passed",
+      "status": "passed",
+      "test_suite_revision": "5a77092112b1d7b9d34abb75b4e391bea76c1383",
+      "tested_at": "2026-12-16"
+    },
+    {
+      "ai": "262.10315.187",
       "cli": "0.177.3",
       "idea": "2026.2.2",
       "marketplace_compatible": true,
@@ -237,6 +247,16 @@
       "status": "failed",
       "test_suite_revision": "b40c454927c0a9bc0a9d7763712ec0d18998a21a",
       "tested_at": "2026-12-14"
+    },
+    {
+      "ai": "262.10315.187",
+      "cli": "0.178.0",
+      "idea": "2026.2.2",
+      "marketplace_compatible": true,
+      "reason": "Full Docker compatibility check passed",
+      "status": "passed",
+      "test_suite_revision": "5a77092112b1d7b9d34abb75b4e391bea76c1383",
+      "tested_at": "2026-12-16"
     }
   ],
   "discover_cli_after": "2026-09-25",
