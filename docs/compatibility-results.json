@@ -220,6 +220,26 @@
     },
     {
       "ai": "262.10315.187",
+      "cli": "0.176.1",
+      "idea": "2026.2.2",
+      "marketplace_compatible": true,
+      "reason": "Full Docker compatibility check passed",
+      "status": "passed",
+      "test_suite_revision": "f2103e9d38eba6001573284b886601f6180a8ffb",
+      "tested_at": "2026-12-17"
+    },
+    {
+      "ai": "262.10315.187",
+      "cli": "0.177.0",
+      "idea": "2026.2.2",
+      "marketplace_compatible": true,
+      "reason": "Full Docker compatibility check passed",
+      "status": "passed",
+      "test_suite_revision": "f2103e9d38eba6001573284b886601f6180a8ffb",
+      "tested_at": "2026-12-17"
+    },
+    {
+      "ai": "262.10315.187",
       "cli": "0.177.1",
       "idea": "2026.2.2",
       "marketplace_compatible": true,
